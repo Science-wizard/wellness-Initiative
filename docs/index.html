@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wellness Initiative — Live well. Understand deeply. Thrive naturally.</title>
+<meta name="description" content="An evidence-informed guide to understanding your body, strengthening your mind and building a healthier relationship with everyday life.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18' fill='%230c100d'/%3E%3Cpath d='M20 29c0-8 1-13 8-17-1 9-3 14-8 17Zm0 0c0-6-1-10-6-13 .7 7 2.5 11 6 13Z' stroke='%23a9c6a0' stroke-width='2' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip-link" href="#overview">Skip to content</a>
+<div class="ambient" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span><span class="grain"></span></div>
+
+<aside class="sidebar" aria-label="Primary">
+  <a class="brand" href="#overview">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.4"/><path d="M20 29c0-8 1-13 8-17-1 9-3 14-8 17Zm0 0c0-6-1-10-6-13 .7 7 2.5 11 6 13Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+    <span><strong>Wellness<br>Initiative</strong><small>An operating system<br>for living well</small></span>
+  </a>
+  <nav class="side-nav" id="sideNav">
+    <a href="#overview" class="active"><span>01</span>Overview</a>
+    <a href="#body"><span>02</span>Understand Your Body</a>
+    <a href="#nutrition"><span>03</span>Nutrition</a>
+    <a href="#fitness"><span>04</span>Fitness</a>
+    <a href="#sleep"><span>05</span>Sleep &amp; Recovery</a>
+    <a href="#mental"><span>06</span>Mental Wellness</a>
+    <a href="#hobbies"><span>07</span>Hobbies</a>
+    <a href="#preventive"><span>08</span>Preventive Healthcare</a>
+    <a href="#lifestyle"><span>09</span>Lifestyle</a>
+    <a href="#environment"><span>10</span>Environment</a>
+    <a href="#relationships"><span>11</span>Relationships</a>
+    <a href="#science"><span>12</span>Science Library</a>
+    <a href="#progress"><span>13</span>My Progress</a>
+    <a href="#settings"><span>14</span>Settings</a>
+  </nav>
+  <div class="side-foot">
+    <button class="theme-btn" id="themeToggle" type="button" aria-pressed="false"><span class="dot"></span><span id="themeLabel">Morning light</span></button>
+    <p>Education, not medical advice.<br>Your data stays on this device.</p>
+  </div>
+</aside>
+
+<div class="shell">
+<header class="topbar">
+  <a class="brand brand-small" href="#overview"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.4"/><path d="M20 29c0-8 1-13 8-17-1 9-3 14-8 17Zm0 0c0-6-1-10-6-13 .7 7 2.5 11 6 13Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><strong>Wellness Initiative</strong></a>
+  <button class="theme-btn theme-btn-top" id="themeToggleTop" type="button" aria-pressed="false"><span class="dot"></span><span>Light</span></button>
+</header>
+
+<main>
+<!-- ============ OVERVIEW ============ -->
+<section id="overview" class="hero section">
+  <p class="eyebrow reveal">A digital institute for human well-being</p>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <h1 class="reveal">Live well.<br><em>Understand deeply.</em><br>Thrive naturally.</h1>
+      <p class="lead reveal">An evidence-informed guide to understanding your body, strengthening your mind and building a healthier relationship with everyday life.</p>
+      <p class="reveal soft">Understand your biology. Respect your body. Strengthen your mind. Cultivate meaningful habits. Live deliberately.</p>
+      <div class="cta-row reveal">
+        <a class="btn btn-primary" href="#body">Begin with your body</a>
+        <a class="btn btn-ghost" href="#progress">Shape today gently</a>
+      </div>
+      <div class="hero-principles reveal">
+        <span>Evidence-informed</span><span>Gentle, never guilt</span><span>The whole person</span>
+      </div>
+    </div>
+    <div class="alive-panel reveal" aria-label="A moment to breathe">
+      <div class="alive-head"><span id="greeting">Hello, and welcome</span><span class="live-dot" aria-hidden="true"></span></div>
+      <div class="breath-wrap">
+        <div class="breath-orb" id="breathOrb"><span id="breathCount">4</span></div>
+        <p class="breath-phase" id="breathPhase">Breathe with the circle</p>
+        <p class="breath-hint" id="breathHint">In for 4 · Hold for 4 · Out for 6 — a longer exhale helps you settle.</p>
+        <div class="breath-controls">
+          <button class="btn btn-primary btn-small" id="breathBtn" type="button">Begin breathing</button>
+          <span class="breath-cycles" id="breathCycles">0 cycles</span>
+        </div>
+      </div>
+      <svg class="ecg" viewBox="0 0 420 56" fill="none" aria-hidden="true"><path d="M0 28h110l10-14 14 30 10-16h70l10-14 14 30 10-16h172"/></svg>
+      <div class="intention"><small>Today, gently</small><p id="intentionText">Step outside for a few minutes of daylight.</p><button class="text-btn" id="intentionBtn" type="button">Another intention ↻</button></div>
+    </div>
+  </div>
+
+  <div class="pillars reveal" aria-label="The six pillars of wellness">
+    <a href="#fitness"><span>01</span><strong>Physical</strong><small>Move, strengthen, recover</small></a>
+    <a href="#mental"><span>02</span><strong>Mental</strong><small>Understand your inner weather</small></a>
+    <a href="#nutrition"><span>03</span><strong>Nutritional</strong><small>Eat to nourish</small></a>
+    <a href="#mental"><span>04</span><strong>Emotional</strong><small>Feel, name, regulate</small></a>
+    <a href="#relationships"><span>05</span><strong>Social</strong><small>Belong and connect</small></a>
+    <a href="#hobbies"><span>06</span><strong>Intellectual</strong><small>Stay curious, for life</small></a>
+  </div>
+
+  <blockquote class="central reveal">
+    <p>“We spend years learning how machines work. Yet the most sophisticated biological system we interact with every single day is our own body.”</p>
+    <cite>We should understand it. Respect it. Maintain it — and give it the conditions to function well.</cite>
+  </blockquote>
+</section>
+
+<!-- ============ 01 BODY ============ -->
+<section id="body" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 01 · Human Biology Explorer</p><h2>Understand <em>your body</em></h2><p>Before learning how to maintain the body, understand how it works. Your systems are interconnected — poor sleep shapes appetite, stress shapes sleep, movement shapes heart and mind. Every system below explains how it works, what keeps it healthy, common problems, and warning signs worth medical attention.</p></header>
+  <div class="tabs reveal" id="systemTabs" role="tablist" aria-label="Body systems"></div>
+  <div class="explorer panel reveal" id="systemPanel" style="--sys:#e8a09a">
+    <div class="sys-stage"><div class="sys-visual" id="sysVisual"></div><p class="sys-stage-note">Schematic illustration — a gentle map, not an anatomical diagnosis.</p></div>
+    <div class="sys-body">
+      <h3 id="sysName"></h3><p class="sys-tagline" id="sysTagline"></p><p id="sysDesc"></p>
+      <h4>Primary functions</h4><div class="chips" id="sysFunctions"></div>
+      <div class="two-col">
+        <div><h4>What keeps it healthy</h4><ul class="tick-list" id="sysHealthy"></ul></div>
+        <div><h4>Common problems to know</h4><ul class="dot-list" id="sysProblems"></ul></div>
+      </div>
+      <div class="warning-box"><strong>Seek medical attention promptly for</strong><p id="sysWarning"></p></div>
+    </div>
+  </div>
+
+  <div class="panel urine reveal">
+    <div class="panel-head"><h3>Reading urine colour — with care</h3><span class="pill pill-warn">Colour alone never diagnoses</span></div>
+    <p class="soft">Urine colour varies with hydration, food and medication. Use this only as general education — never to diagnose yourself.</p>
+    <div class="urine-scale">
+      <div><span style="--c:#f6e9b8"></span><strong>Pale yellow</strong><small>Commonly normal</small></div>
+      <div><span style="--c:#eccd5f"></span><strong>Dark yellow</strong><small>Often concentrated urine — you may need fluid</small></div>
+      <div><span style="--c:#c98a3d"></span><strong>Amber / brown</strong><small>Can reflect concentration, foods, medicines, or liver-related issues</small></div>
+      <div><span style="--c:#d9756b"></span><strong>Pink or red</strong><small>May be blood, or certain food / medication pigments</small></div>
+      <div><span style="--c:#8a5a44"></span><strong>Tea-coloured</strong><small>May involve blood pigments or liver-related problems</small></div>
+    </div>
+    <p class="callout-inline"><strong>Visible blood in urine must be medically evaluated — even without pain.</strong> If you cannot urinate and your bladder feels painfully full, seek urgent care.</p>
+  </div>
+</section>
+
+<!-- ============ 02 NUTRITION ============ -->
+<section id="nutrition" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 02 · Nutrition Intelligence</p><h2>Eat to <em>nourish</em></h2><p>Not merely to satisfy hunger. Build a sustainable, balanced diet around adequate protein, plants, fibre and foods you actually enjoy — without extreme diets or fear.</p></header>
+
+  <div class="nutrition-grid">
+    <div class="panel plate-panel reveal">
+      <h3>Compose a nourishing plate</h3><p class="soft">Choose one from each group and watch a balanced plate come together.</p>
+      <div class="plate-wrap">
+        <div class="plate" id="plate"><span id="plateCenter">Your<br>plate</span></div>
+        <div class="plate-legend" id="plateLegend"></div>
+      </div>
+      <div class="plate-picks" id="platePicks"></div>
+      <p class="plate-summary" id="plateSummary">Pick a protein, a carbohydrate, vegetables and a healthy fat to begin.</p>
+    </div>
+    <div class="stack">
+      <div class="panel reveal"><h3>The three macronutrients</h3>
+        <details class="acc"><summary>Protein — build &amp; repair</summary><p>Supports muscle, tissue repair, enzymes and immune function. Sources: dal, chickpeas, kidney beans, tofu, paneer, soybeans, eggs, fish, chicken.</p></details>
+        <details class="acc"><summary>Carbohydrates — your primary energy</summary><p>Fuel glucose metabolism and glycogen stores. Favour complex carbs and fibre: rice, oats, whole wheat, fruits, potatoes, millets.</p></details>
+        <details class="acc"><summary>Healthy fats — hormones &amp; absorption</summary><p>Needed for cell membranes, hormone production and absorbing fat-soluble vitamins. Nuts, seeds, olive &amp; groundnut oil, fatty fish.</p></details>
+      </div>
+      <div class="panel reveal"><h3>Hydration intelligence</h3><p>Water supports circulation, temperature regulation and kidney filtration. Drink according to thirst, more in heat or exercise — and know that excessive water can also be dangerous. There is <strong>no single universal daily target</strong> for everyone.</p></div>
+    </div>
+  </div>
+
+  <div class="panel reveal">
+    <div class="panel-head wrap"><h3>Indian nutrition library</h3><span class="pill">Values are estimates — recipes &amp; portions vary</span></div>
+    <div class="filter-row">
+      <input class="search" id="foodSearch" type="search" placeholder="Search idli, dal, paneer…" aria-label="Search foods">
+      <div class="mini-tabs" id="foodMeals"></div>
+    </div>
+    <div class="food-grid" id="foodGrid"></div>
+    <p class="empty-note" id="foodEmpty" hidden>No foods match that search yet — try “dal” or “oats”.</p>
+  </div>
+
+  <div class="panel reveal">
+    <h3>Micronutrient library</h3><p class="soft">Tap a nutrient to learn its job and where to find it in food. Food first — supplementation only when testing or a clinician suggests it.</p>
+    <div class="chips chips-tappable" id="nutrientChips"></div>
+    <div class="nutrient-detail" id="nutrientDetail"></div>
+  </div>
+</section>
+
+<!-- ============ 03 FITNESS ============ -->
+<section id="fitness" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 03 · Physical Fitness</p><h2>Build a body <em>capable of life</em></h2><p>Fitness is not about appearance. It is strength, endurance, mobility, balance and independence — built progressively, recovered from properly.</p></header>
+  <div class="tabs reveal" id="fitTabs" role="tablist" aria-label="Training categories"></div>
+  <div class="panel reveal"><div class="panel-head"><h3 id="fitTitle"></h3><span class="pill" id="fitMuscles"></span></div><div class="exercise-grid" id="fitGrid"></div><p class="soft" id="fitTip"></p></div>
+  <div class="three-col">
+    <div class="panel reveal"><h3>Cardiovascular baseline</h3><p>WHO guidance for adults: <strong>150–300 minutes</strong> of moderate aerobic activity (or 75–150 vigorous) per week, plus muscle-strengthening on 2+ days. Start where you are — walking counts, deeply.</p></div>
+    <div class="panel reveal"><h3>Posture, without rigidity</h3><p>No single posture is universally “correct”. Vary position, take movement breaks, set your desk so you can sit tall without strain, and lift with your legs.</p></div>
+    <div class="panel reveal mobility"><h3>60-second mobility break</h3><p>Stand, roll your shoulders, open your chest, hinge hips gently, breathe.</p><div class="timer-row"><span class="timer-face" id="mobTimer">60</span><button class="btn btn-primary btn-small" id="mobBtn" type="button">Start</button></div></div>
+  </div>
+  <div class="panel reveal"><h3>Body composition, honestly</h3><p>Weight alone tells little. Body fat, lean and muscle mass, waist circumference and fitness all matter. <strong>BMI is a screening measure, not a complete assessment of health.</strong> Aim for realistic, capable goals — not someone else's standard.</p></div>
+</section>
+
+<!-- ============ 04 SLEEP ============ -->
+<section id="sleep" class="section sleep-sec">
+  <header class="section-head reveal"><p class="eyebrow">Module 04 · Sleep &amp; Recovery</p><h2>Recovery is <em>part of training</em></h2><p>Sleep maintains the brain and body: deep sleep restores the body, REM consolidates memory and emotion. For most adults, aim for roughly <strong>7–9 hours</strong> — without turning rest into another source of anxiety.</p></header>
+  <div class="three-col">
+    <div class="sleep-stage reveal"><span>Deep sleep</span><p>Physical repair, growth hormone release, immune support.</p></div>
+    <div class="sleep-stage reveal"><span>REM sleep</span><p>Dreaming, memory consolidation, emotional processing.</p></div>
+    <div class="sleep-stage reveal"><span>Circadian rhythm</span><p>Your inner 24-hour clock, set by light, meals and routine. Melatonin rises as evening falls.</p></div>
+  </div>
+  <div class="two-col-panels">
+    <div class="panel reveal">
+      <h3>Wake rested — sleep-cycle calculator</h3><p class="soft">Sleep cycles run ~90 minutes. Choose a bedtime and how many complete cycles you'd like (plus ~15 min to fall asleep).</p>
+      <label class="field"><span>Bedtime</span><input type="time" id="bedtime" value="22:30"></label>
+      <div class="mini-tabs" id="cyclePick">
+        <button type="button" data-c="4">4 cycles · 6h</button><button type="button" data-c="5" class="on">5 cycles · 7.5h</button><button type="button" data-c="6">6 cycles · 9h</button>
+      </div>
+      <div class="wake-result" id="wakeResult"></div>
+    </div>
+    <div class="panel reveal">
+      <h3>Habits that help you sleep</h3>
+      <ul class="tick-list">
+        <li>Keep a relatively consistent sleep &amp; wake time</li><li>Make the room dark, quiet and cool</li><li>Dim stimulating screens near bedtime</li><li>Keep caffeine earlier in the day</li><li>Move daily; get daylight</li><li>Protect sleep — don't trade it for productivity</li>
+      </ul>
+    </div>
+  </div>
+  <div class="panel reveal">
+    <h3>Sleep log <small class="soft">— gentle, optional, only on this device</small></h3>
+    <form class="log-form" id="sleepForm">
+      <label class="field"><span>Fell asleep</span><input type="time" id="logBed" required></label>
+      <label class="field"><span>Woke up</span><input type="time" id="logWake" required></label>
+      <label class="field"><span>Sleep quality</span><select id="logQuality"><option value="5">Restful</option><option value="4">Good</option><option value="3" selected>Okay</option><option value="2">Light</option><option value="1">Restless</option></select></label>
+      <label class="field"><span>Morning energy</span><select id="logEnergy"><option>Steady</option><option>Bright</option><option>Slow</option><option>Tired</option></select></label>
+      <button class="btn btn-primary btn-small" type="submit">Save tonight's note</button>
+    </form>
+    <div class="log-list" id="sleepList"></div>
+  </div>
+</section>
+
+<!-- ============ 05 MENTAL ============ -->
+<section id="mental" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 05 · Mental Wellness</p><h2>A healthy mind is <em>part of a healthy life</em></h2><p>Physical wellness without mental wellness is incomplete. Learn to notice emotion, ride stress waves, and reflect — with kindness toward yourself.</p></header>
+  <div class="two-col-panels">
+    <div class="panel reveal">
+      <h3>Try a scenario</h3>
+      <div class="mini-tabs" id="scenarioTabs"></div>
+      <p id="scenarioText" class="scenario-text"></p>
+      <div class="scenario-opts" id="scenarioOpts"></div>
+      <p class="scenario-feedback" id="scenarioFeedback" aria-live="polite"></p>
+    </div>
+    <div class="panel reveal">
+      <h3>Daily reflection</h3>
+      <div class="prompt-card"><p id="journalPrompt"></p><button class="text-btn" id="promptBtn" type="button">Another prompt ↻</button></div>
+      <textarea id="journalText" rows="4" placeholder="Write freely — this stays only on this device…"></textarea>
+      <div class="row-between"><span class="soft small" id="journalSaved"></span><button class="btn btn-primary btn-small" id="journalSave" type="button">Save reflection</button></div>
+      <div class="log-list" id="journalList"></div>
+    </div>
+  </div>
+  <div class="three-col">
+    <div class="panel reveal"><h3>When stress spikes</h3><ul class="dot-list"><li>Slow your exhale (see breathing above)</li><li>Step into daylight or nature</li><li>Move your body a little</li><li>Write what you feel, unedited</li></ul></div>
+    <div class="panel reveal"><h3>Grow your mind</h3><p>Reading, chess, maths, languages, music, programming and problem-solving strengthen attention and neuroplasticity — the brain's lifelong ability to adapt.</p></div>
+    <div class="panel reveal support"><h3>Professional support</h3><p>Everyday stress tools are not treatment for depression, anxiety, trauma or dependence. If distress persists, please reach out to a professional — that is strength, not failure.</p><p><strong>In India:</strong> Tele-MANAS <a href="tel:14416">14416</a> (24×7 mental-health support) · Emergency <a href="tel:112">112</a>. Elsewhere, contact your local crisis line or emergency services.</p></div>
+  </div>
+</section>
+
+<!-- ============ 06 HOBBIES ============ -->
+<section id="hobbies" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 06 · Hobbies &amp; Flourishing</p><h2>Life is more than <em>work and sleep</em></h2><p>Some activities should simply be enjoyable. Discover a hobby by the life you actually have — time, budget, indoors or out, alone or together — and save the ones that spark curiosity.</p></header>
+  <div class="panel reveal">
+    <div class="filter-row filters-bar">
+      <select id="hobbyCat" aria-label="Hobby category"><option value="all">All kinds</option><option>Intellectual</option><option>Creative</option><option>Physical</option><option>Social</option><option>Nature</option></select>
+      <select id="hobbyTime" aria-label="Time available"><option value="all">Any time</option><option value="short">Under 30 min</option><option value="session">A relaxed hour+</option></select>
+      <select id="hobbyCost" aria-label="Budget"><option value="all">Any budget</option><option value="free">Free</option><option value="low">Low cost</option></select>
+      <select id="hobbyPlace" aria-label="Setting"><option value="all">Anywhere</option><option value="indoor">Indoors</option><option value="outdoor">Outdoors</option></select>
+      <select id="hobbySocial" aria-label="Together or alone"><option value="all">Solo or together</option><option value="solo">On my own</option><option value="together">With people</option></select>
+    </div>
+    <div class="food-grid" id="hobbyGrid"></div>
+    <p class="empty-note" id="hobbyEmpty" hidden>Nothing matches those filters yet — loosen just one and see what appears.</p>
+  </div>
+  <div class="panel reveal"><div class="panel-head"><h3>My hobby collection</h3><span class="pill" id="hobbyCount">0 saved</span></div><div class="chips" id="hobbyCollection"><span class="soft">Tap “Save” on a hobby above to begin your collection.</span></div></div>
+</section>
+
+<!-- ============ 07 PREVENTIVE ============ -->
+<section id="preventive" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 07 · Preventive Healthcare</p><h2>Prevention, awareness, <em>early care</em></h2><p>Healthy habits reduce risk — they do not eliminate disease. Routine checks, vaccination, screening and prompt evaluation of unusual symptoms are part of living well.</p></header>
+  <div class="emergency reveal" role="alert">
+    <strong>Seek emergency care immediately for</strong>
+    <p>Severe chest pain or pressure · Sudden difficulty breathing · Stroke warning signs (face, arm, speech) · Severe allergic reaction · Loss of consciousness · Severe uncontrolled bleeding · Inability to urinate with painful bladder distension.</p>
+    <p>In India call <a href="tel:112"><strong>112</strong></a>; elsewhere, your local emergency number.</p>
+  </div>
+  <div class="panel reveal">
+    <div class="panel-head wrap"><h3>Symptom awareness library</h3><input class="search search-inline" id="symSearch" type="search" placeholder="Search a symptom…" aria-label="Search symptoms"></div>
+    <p class="soft">Education only. Symptoms alone cannot establish a diagnosis, and a symptom appearing for the first time should never be assumed harmless.</p>
+    <div id="symList"></div>
+    <p class="empty-note" id="symEmpty" hidden>No matching symptom — if something feels wrong or persistent, please consult a clinician.</p>
+  </div>
+  <div class="three-col">
+    <div class="panel reveal"><h3>Routine monitoring</h3><p>Blood pressure, glucose, lipids, blood counts, kidney &amp; liver tests, dental and vision exams, age-appropriate screening. Frequency depends on age, history and risk — not every test is for everyone.</p></div>
+    <div class="panel reveal"><h3>Vaccination awareness</h3><p>Vaccines train your immune system safely. Adults should discuss influenza, tetanus boosters, hepatitis and other vaccines by eligibility and local recommendations with a clinician.</p></div>
+    <div class="panel reveal"><h3>Your health, your vault</h3><p>Keep allergies, medicines, vaccination and lab records you choose — privately, under your control. Nothing here is uploaded anywhere.</p></div>
+  </div>
+</section>
+
+<!-- ============ 08 LIFESTYLE ============ -->
+<section id="lifestyle" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 08 · Daily Lifestyle Design</p><h2>Design a day that <em>supports life</em></h2><p>Sustainable rhythms, not rigid schedules. Tell us the shape of your days and we'll sketch a gentle routine you can adapt.</p></header>
+  <div class="panel reveal">
+    <form class="routine-form" id="routineForm">
+      <label class="field"><span>Your days look like</span><select id="rPersona"><option value="student">Student</option><option value="professional">Working professional</option><option value="shift">Shift worker</option><option value="family">Family-centred days</option></select></label>
+      <label class="field"><span>Movement right now</span><select id="rActivity"><option value="gentle">Gentle beginnings</option><option value="steady" selected>Steady and regular</option><option value="active">Active &amp; keen</option></select></label>
+      <label class="field"><span>Evenings usually</span><select id="rEvening"><option value="home">Quiet at home</option><option value="social">With people</option><option value="study">Study / work continues</option></select></label>
+      <button class="btn btn-primary btn-small" type="submit">Sketch my day</button>
+    </form>
+    <div class="day-timeline" id="dayTimeline"></div>
+  </div>
+</section>
+
+<!-- ============ 09 ENVIRONMENT ============ -->
+<section id="environment" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 09 · Environmental Wellness</p><h2>Your environment <em>influences your biology</em></h2><p>Clean air, safe water, light, quiet and green space shape sleep, lungs, mood and energy. Small home adjustments add up — without fear.</p></header>
+  <div class="two-col-panels">
+    <div class="panel reveal">
+      <div class="panel-head"><h3>Home wellness checklist</h3><span class="pill" id="envCount">0 of 8</span></div>
+      <div class="progress-track"><span id="envBar"></span></div>
+      <div class="check-list" id="envList"></div>
+      <p class="soft small">Progress here is a checklist, not a health score. Pick one item this week.</p>
+    </div>
+    <div class="panel reveal"><h3>Minimise avoidable exposures</h3><ul class="dot-list"><li>Ventilate rooms; reduce indoor smoke</li><li>Store food safely; watch expiry dates</li><li>Use sun protection outdoors</li><li>Keep noise in check where you sleep &amp; work</li><li>Dispose of waste responsibly</li><li>Spend time near green spaces when you can</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ 10 RELATIONSHIPS ============ -->
+<section id="relationships" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Module 10 · Social &amp; Relationship Wellness</p><h2>Humans are <em>social organisms</em></h2><p>Trust, respect and genuine connection protect mental health across a lifetime. Loneliness is a signal worth answering, gently.</p></header>
+  <div class="two-col-panels">
+    <div class="panel reveal"><h3>A small connection today</h3><div class="mini-tabs wrap-tabs" id="connectPick">
+      <button type="button" data-k="call">Call family</button><button type="button" data-k="friend">Meet a friend</button><button type="button" data-k="community">Join something</button><button type="button" data-k="cook">Cook together</button><button type="button" data-k="listen">Listen deeply</button>
+    </div><p class="scenario-text" id="connectText"></p></div>
+    <div class="panel reveal"><h3>Relationships that help us thrive</h3><ul class="tick-list"><li>Communicate feelings without aggression</li><li>Resolve conflict with empathy and respect</li><li>Keep healthy, kind boundaries</li><li>Offer support — and accept it</li><li>Show up in small, regular ways</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ 11 SCIENCE ============ -->
+<section id="science" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Knowledge Centre · Science Library</p><h2>Understand <em>the evidence</em></h2><p>Wellness claims are everywhere. Here, learn to weigh them. We distinguish established consensus from preliminary hypotheses — and never invent references.</p></header>
+  <div class="panel ladder reveal">
+    <h3>The evidence hierarchy</h3>
+    <ol class="ladder-list">
+      <li><span>1</span><div><strong>Established scientific consensus</strong><small>Decades of convergent research — e.g. vaccination, not smoking, regular movement.</small></div></li>
+      <li><span>2</span><div><strong>Strong supporting research</strong><small>Consistent, well-designed studies pointing the same way.</small></div></li>
+      <li><span>3</span><div><strong>Emerging research</strong><small>Promising, but still accumulating.</small></div></li>
+      <li><span>4</span><div><strong>Preliminary hypotheses</strong><small>Early or small studies — interesting, not settled.</small></div></li>
+      <li><span>5</span><div><strong>Unsupported wellness claims</strong><small>Marketing dressed as science. Be kindly sceptical.</small></div></li>
+    </ol>
+  </div>
+  <div class="three-col">
+    <div class="panel reveal"><h3>Explore the science</h3><div class="chips"><span>Human anatomy</span><span>Physiology</span><span>Nutrition science</span><span>Exercise physiology</span><span>Sleep science</span><span>Neuroscience</span><span>Psychology</span><span>Preventive medicine</span><span>Environmental health</span><span>Healthy ageing</span></div><p class="soft small">Full illustrated articles are being carefully authored module by module — honest “in progress”, never invented.</p></div>
+    <div class="panel reveal science-sources"><h3>Trusted sources</h3><ul class="source-list">
+      <li><a href="https://www.who.int" target="_blank" rel="noopener">World Health Organization</a></li>
+      <li><a href="https://www.nih.gov" target="_blank" rel="noopener">National Institutes of Health</a></li>
+      <li><a href="https://www.niddk.nih.gov" target="_blank" rel="noopener">NIDDK — diabetes, digestive &amp; kidney</a></li>
+      <li><a href="https://www.cdc.gov" target="_blank" rel="noopener">Centers for Disease Control and Prevention</a></li>
+      <li><a href="https://www.nhs.uk" target="_blank" rel="noopener">National Health Service</a></li>
+      <li><a href="https://www.icmr.gov.in" target="_blank" rel="noopener">Indian Council of Medical Research</a></li>
+    </ul></div>
+    <div class="panel reveal"><h3>How to read a health claim</h3><ul class="dot-list"><li>Who funded it? How many people? For how long?</li><li>Was it compared against anything?</li><li>Does it promise a cure or a miracle?</li><li>Would your clinician recognise this evidence?</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ 12 PROGRESS ============ -->
+<section id="progress" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Personal Wellness Dashboard</p><h2>Your progress, <em>gently seen</em></h2><p>Patterns, not pressure. There is deliberately <strong>no universal health score</strong> — you are not a number. Missing a day is not failure; returning is the practice.</p></header>
+  <div class="dash-grid reveal">
+    <div class="dash-tile"><small>Today's habits</small><strong id="dashHabits">0 / 0</strong><span id="dashHabitsNote">Begin with one kind action.</span></div>
+    <div class="dash-tile"><small>Last sleep note</small><strong id="dashSleep">—</strong><span id="dashSleepNote">Log sleep in Module 04.</span></div>
+    <div class="dash-tile"><small>Reflections saved</small><strong id="dashJournal">0</strong><span>Prompts live in Module 05.</span></div>
+    <div class="dash-tile"><small>Hobbies saved</small><strong id="dashHobbies">0</strong><span>Discovery lives in Module 06.</span></div>
+  </div>
+  <div class="two-col-panels">
+    <div class="panel reveal">
+      <div class="panel-head"><h3>Today's gentle habits</h3><button class="text-btn" id="habitReset" type="button">Reset day</button></div>
+      <div class="check-list" id="habitList"></div>
+      <form class="habit-add" id="habitForm"><input id="habitInput" type="text" placeholder="Add your own habit — e.g. Evening walk" maxlength="80" aria-label="New habit"><button class="btn btn-primary btn-small" type="submit">Add</button></form>
+      <p class="soft small" id="habitGentle">Tick what happened today. Tomorrow is a fresh page.</p>
+    </div>
+    <div class="panel reveal">
+      <h3>This week</h3><div class="week-dots" id="weekDots"></div>
+      <h3 class="mt">Choose one intention</h3>
+      <div class="mini-tabs wrap-tabs" id="focusPick">
+        <button type="button" data-k="move">Move more</button><button type="button" data-k="sleep">Sleep kinder</button><button type="button" data-k="eat">Eat with plants</button><button type="button" data-k="mind">Quiet mind</button><button type="button" data-k="people">Reach out</button>
+      </div><p class="scenario-text" id="focusText"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 13 SETTINGS ============ -->
+<section id="settings" class="section">
+  <header class="section-head reveal"><p class="eyebrow">Personalisation</p><h2>Make this <em>yours</em></h2><p>Optional preferences shape suggestions like your food library and routine. Never required, never medical, and stored only on this device.</p></header>
+  <div class="two-col-panels">
+    <div class="panel reveal">
+      <label class="field"><span>Age range</span><select id="pAge"><option>Prefer not to say</option><option>Under 18</option><option>18–29</option><option>30–44</option><option>45–59</option><option>60+</option></select></label>
+      <label class="field"><span>Activity level</span><select id="pActivity"><option>Mostly seated</option><option selected>Lightly active</option><option>Active daily</option><option>Athlete in training</option></select></label>
+      <label class="field"><span>Dietary preference</span><select id="pDiet"><option value="all">No restriction</option><option value="veg">Vegetarian</option><option value="vegan">Vegan</option></select></label>
+      <label class="field"><span>Fitness experience</span><select id="pFit"><option>New to exercise</option><option selected>Some experience</option><option>Experienced</option></select></label>
+      <label class="field"><span>Typical sleep window</span><select id="pSleepPref"><option>Early bird</option><option selected>Steady rhythm</option><option>Night owl</option><option>Shift-based</option></select></label>
+      <p class="saved-note" id="prefSaved" aria-live="polite">Preferences save automatically on this device.</p>
+    </div>
+    <div class="panel reveal">
+      <h3>Experience</h3>
+      <div class="setting-row"><div><strong>Morning light theme</strong><small>Swap deep charcoal for warm paper light.</small></div><button class="switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="Toggle light theme"><span></span></button></div>
+      <div class="setting-row"><div><strong>Calm motion</strong><small>Reduce animation throughout the institute.</small></div><button class="switch" id="motionSwitch" type="button" role="switch" aria-checked="false" aria-label="Toggle reduced motion"><span></span></button></div>
+      <div class="setting-row"><div><strong>On-device data</strong><small>Habits, sleep notes, journal and preferences never leave this browser.</small></div></div>
+      <h3 class="mt">Start fresh</h3><p class="soft">Clear everything stored locally and return to defaults.</p>
+      <button class="btn btn-ghost btn-small" id="wipeBtn" type="button">Clear my on-device data</button>
+      <p class="saved-note" id="wipeNote" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p class="footer-quote">“A better understanding of life begins with understanding the organism living it.”</p>
+  <p><strong>Wellness Initiative</strong> is an educational and lifestyle-support platform. It is not a medical diagnostic tool and does not replace qualified healthcare professionals. Lifestyle guidance here is general education; individual needs vary with age, history, medication and genetics. Please seek professional advice for unusual, persistent or concerning symptoms.</p>
+  <p class="soft small">Nutrition values shown are estimates unless sourced from a verified database. Made with care — for healthier, happier, more harmonious lives.</p>
+  <a class="text-btn" href="#overview">Back to the beginning ↑</a>
+</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

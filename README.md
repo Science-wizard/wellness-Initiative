@@ -1,5 +1,21 @@
 # wellness-Initiative
 
+---
+
+## CURRENT BUILD — alive today
+
+The vision below is now a living static site in **`docs/`** (Phase 1 visual foundation + interactive core):
+
+- **Run it:** open `docs/index.html`, or serve the folder: `python3 -m http.server 8123 --directory docs`
+- **Deploy:** GitHub Pages → deploy from `main` branch, folder `/docs` (no separate deploy branch).
+- **What's working:** all 14 sidebar sections — guided breathing & daily intentions, the 7-system Body Explorer with urine-colour education, the nourishing-plate builder, a searchable Indian food & micronutrient library, Push/Pull/Legs/Core explorer, sleep-cycle calculator + sleep log, emotional scenarios & reflection journal, filterable hobby discovery with a personal collection, symptom-awareness library with emergency guidance, a daily-routine generator, a home-wellness checklist, relationship prompts, the evidence hierarchy with trusted sources, a no-score habit dashboard, and personalisation settings. Habits, sleep notes, journal, saved hobbies and preferences are stored **only on the user's device** (`localStorage`) — nothing is uploaded, and there is deliberately no universal health score.
+- **Design:** deep charcoal + warm off-white + muted sage/soft blue (per §7), Fraunces italic serif with Manrope, optional warm-paper light mode, reduced-motion support, fully responsive.
+- **Next phases:** per the roadmap in §11 — fuller illustrated Science Library articles (Phase 2/6), accounts/sync (Phase 6) only when the on-device experience proves itself.
+
+> Education, not medical advice. This platform never diagnoses, never invents references, and always points people to qualified professionals for symptoms that matter.
+
+---
+
 # WELLNESS INITIATIVE
 ### An Operating System for Living Well.
 
